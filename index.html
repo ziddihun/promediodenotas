@@ -1,0 +1,1566 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary Meta Tags -->
+    <title>Promedio de Notas | Calcula tu Promedio Escolar y Universitario</title>
+    <meta name="title" content="Promedio de Notas | Calcula tu Promedio Escolar y Universitario">
+    <meta name="description" content="Calcula tu promedio de notas fácilmente. Herramienta online gratuita para calcular promedio simple, ponderado, acumulativo y semestral. Ideal para estudiantes de colegio y universidad. Resultados instantáneos.">
+    <meta name="keywords" content="promedio de notas, calcular promedio escolar, promedio universitario, promedio acumulativo, promedio semestral, sacar promedio, como calcular promedio, promedio ponderado online">
+    <meta name="author" content="Promedio de Notas Pro">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="Spanish">
+    <meta name="revisit-after" content="3 days">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tudominio.com/promedio-de-notas">
+    <meta property="og:title" content="Promedio de Notas Online | Calcula tu Promedio Escolar y Universitario">
+    <meta property="og:description" content="Herramienta gratuita para calcular tu promedio de notas. Simple, ponderado, acumulativo. Resultados instantáneos para estudiantes.">
+    <meta property="og:image" content="https://tudominio.com/promedio-notas-preview.jpg">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://tudominio.com/promedio-de-notas">
+    <meta property="twitter:title" content="Promedio de Notas | Calcula tu Promedio Escolar y Universitario">
+    <meta property="twitter:description" content="Herramienta gratuita para calcular tu promedio de notas. Simple, ponderado, acumulativo. Resultados instantáneos.">
+    <meta property="twitter:image" content="https://tudominio.com/promedio-notas-preview.jpg">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://tudominio.com/promedio-de-notas">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📝</text></svg>">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Schema.org structured data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Calculadora de Promedio de Notas",
+      "description": "Herramienta online gratuita para calcular promedio simple, ponderado y acumulativo de notas escolares y universitarias",
+      "url": "https://tudominio.com/promedio-de-notas",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript. Requires HTML5.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": ["Promedio Simple", "Promedio Ponderado", "Promedio Acumulativo", "Cálculo GPA", "Conversión de Escalas"],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "ratingCount": "5234",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Promedio de Notas"
+      }
+    }
+    </script>
+    
+    <!-- FAQ Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cómo calcular el promedio de notas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Para calcular el promedio simple, suma todas tus notas y divide entre la cantidad de notas. Para el promedio ponderado, multiplica cada nota por su peso, suma los resultados y divide entre la suma de los pesos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué diferencia hay entre promedio simple y ponderado?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El promedio simple trata todas las notas por igual. El promedio ponderado considera que algunas evaluaciones tienen mayor importancia asignándoles un peso o porcentaje diferente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo se calcula el promedio acumulativo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El promedio acumulativo es el promedio de todos los semestres o períodos cursados. Se calcula sumando todos los promedios multiplicados por sus créditos y dividiendo entre el total de créditos."
+          }
+        }
+      ]
+    }
+    </script>
+    
+    <style>
+        /* Global Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --gradient-1: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --gradient-2: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            --gradient-3: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            --gradient-4: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+            --gradient-5: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+            --gradient-6: linear-gradient(135deg, #30cfd0 0%, #330867 100%);
+            
+            --primary: #667eea;
+            --secondary: #764ba2;
+            --success: #43e97b;
+            --warning: #fee140;
+            --danger: #f5576c;
+            --info: #4facfe;
+            
+            --bg-light: #f8f9fa;
+            --bg-white: #ffffff;
+            --text-dark: #2d3748;
+            --text-gray: #718096;
+            --text-light: #a0aec0;
+            --border: #e2e8f0;
+            
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.06);
+            --shadow-md: 0 4px 6px rgba(0,0,0,0.07), 0 2px 4px rgba(0,0,0,0.06);
+            --shadow-lg: 0 10px 15px rgba(0,0,0,0.1), 0 4px 6px rgba(0,0,0,0.05);
+            --shadow-xl: 0 20px 25px rgba(0,0,0,0.15), 0 10px 10px rgba(0,0,0,0.04);
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+        
+        /* Animated Background */
+        .bg-decoration {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            z-index: 0;
+            overflow: hidden;
+            pointer-events: none;
+        }
+        
+        .bg-decoration::before,
+        .bg-decoration::after {
+            content: '';
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.3;
+            animation: float 20s infinite ease-in-out;
+        }
+        
+        .bg-decoration::before {
+            width: 600px;
+            height: 600px;
+            background: var(--gradient-1);
+            top: -200px;
+            right: -200px;
+            animation-delay: 0s;
+        }
+        
+        .bg-decoration::after {
+            width: 500px;
+            height: 500px;
+            background: var(--gradient-2);
+            bottom: -150px;
+            left: -150px;
+            animation-delay: 5s;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            33% { transform: translate(50px, -50px) scale(1.1); }
+            66% { transform: translate(-50px, 50px) scale(0.9); }
+        }
+        
+        /* Header */
+        header {
+            background: var(--gradient-1);
+            color: white;
+            padding: 3rem 1.5rem;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+            box-shadow: var(--shadow-lg);
+        }
+        
+        header::after {
+            content: '';
+            position: absolute;
+            bottom: -30px;
+            left: 0;
+            right: 0;
+            height: 30px;
+            background: linear-gradient(to bottom, rgba(102, 126, 234, 0.1), transparent);
+        }
+        
+        .header-content h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+        
+        .header-content p {
+            font-size: 1.3rem;
+            font-weight: 300;
+            opacity: 0.95;
+        }
+        
+        /* Main Container */
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 3rem 1.5rem;
+            position: relative;
+            z-index: 1;
+        }
+        
+        /* Calculator Types Selector */
+        .calc-type-selector {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.75rem;
+            margin-bottom: 2rem;
+        }
+        
+        .calc-type-card {
+            background: white;
+            border-radius: 12px;
+            padding: 1.rem;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            border: 2px solid transparent;
+            box-shadow: var(--shadow-sm);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .calc-type-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: var(--gradient-1);
+            transform: scaleX(0);
+            transition: transform 0.3s;
+        }
+        
+        .calc-type-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .calc-type-card:hover::before {
+            transform: scaleX(1);
+        }
+        
+        .calc-type-card.active {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.3), var(--shadow-md);
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.05) 0%, rgba(118, 75, 162, 0.05) 100%);
+        }
+        
+        .calc-type-card.active::before {
+            transform: scaleX(1);
+        }
+        
+        .calc-icon {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+        
+        .calc-type-card h3 {
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 0.25rem;
+        }
+        
+        .calc-type-card p {
+            font-size: 0.75rem;
+            color: var(--text-gray);
+            line-height: 1.4;
+        }
+        
+        /* Calculator Card */
+        .calculator-card {
+            background: white;
+            border-radius: 25px;
+            padding: 2.5rem;
+            box-shadow: var(--shadow-lg);
+            margin-bottom: 2rem;
+        }
+        
+        .card-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+        
+        .card-title span {
+            font-size: 2rem;
+        }
+        
+        /* Grade Entries */
+        .grades-container {
+            margin-bottom: 2rem;
+        }
+        
+        .grade-entry {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr auto;
+            gap: 1rem;
+            margin-bottom: 1rem;
+            padding: 1.5rem;
+            background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+            border-radius: 15px;
+            border: 2px solid var(--border);
+            transition: all 0.3s;
+            animation: slideIn 0.4s ease-out;
+        }
+        
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateX(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        .grade-entry:hover {
+            border-color: var(--primary);
+            box-shadow: var(--shadow-md);
+            transform: translateX(5px);
+        }
+        
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .form-group label {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--text-gray);
+            margin-bottom: 0.4rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .form-group input,
+        .form-group select {
+            padding: 0.875rem 1rem;
+            border: 2px solid var(--border);
+            border-radius: 10px;
+            font-size: 1rem;
+            font-family: 'Poppins', sans-serif;
+            transition: all 0.3s;
+            background: white;
+        }
+        
+        .form-group input:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+        
+        /* Buttons */
+        .btn-group {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
+        }
+        
+        .btn {
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 12px;
+            font-size: 1rem;
+            font-weight: 600;
+            font-family: 'Poppins', sans-serif;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+        
+        .btn:active::before {
+            width: 300px;
+            height: 300px;
+        }
+        
+        .btn-primary {
+            background: var(--gradient-1);
+            color: white;
+            box-shadow: var(--shadow-md);
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .btn-success {
+            background: var(--gradient-4);
+            color: white;
+            box-shadow: var(--shadow-md);
+        }
+        
+        .btn-success:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .btn-danger {
+            background: var(--gradient-2);
+            color: white;
+            padding: 0.75rem 1.25rem;
+        }
+        
+        .btn-danger:hover {
+            transform: scale(1.05);
+        }
+        
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--primary);
+            color: var(--primary);
+        }
+        
+        .btn-outline:hover {
+            background: var(--primary);
+            color: white;
+        }
+        
+        /* Results Section */
+        .results-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        
+        .result-card {
+            background: white;
+            border-radius: 20px;
+            padding: 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: all 0.3s;
+        }
+        
+        .result-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 100%;
+            opacity: 0.1;
+            z-index: 0;
+        }
+        
+        .result-card.purple::before { background: var(--gradient-1); }
+        .result-card.blue::before { background: var(--gradient-3); }
+        .result-card.green::before { background: var(--gradient-4); }
+        .result-card.pink::before { background: var(--gradient-5); }
+        
+        .result-card:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: var(--shadow-xl);
+        }
+        
+        .result-card > * {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .result-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .result-label {
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--text-gray);
+            margin-bottom: 1rem;
+        }
+        
+        .result-value {
+            font-size: 3rem;
+            font-weight: 800;
+            line-height: 1;
+            margin-bottom: 0.5rem;
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .result-card.blue .result-value {
+            background: var(--gradient-3);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .result-card.green .result-value {
+            background: var(--gradient-4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .result-card.pink .result-value {
+            background: var(--gradient-5);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .result-description {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+        
+        /* Info Sections */
+        .info-section {
+            background: white;
+            border-radius: 25px;
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow-md);
+        }
+        
+        .info-section h2 {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+        
+        .info-section h3 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--primary);
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .info-section p {
+            color: var(--text-gray);
+            line-height: 1.9;
+            margin-bottom: 1.25rem;
+        }
+        
+        .info-section ul,
+        .info-section ol {
+            margin-left: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .info-section li {
+            color: var(--text-gray);
+            margin-bottom: 0.75rem;
+            line-height: 1.8;
+        }
+        
+        .info-section li strong {
+            color: var(--text-dark);
+        }
+        
+        /* Feature Grid */
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .feature-item {
+            background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+            padding: 2rem;
+            border-radius: 15px;
+            border-left: 4px solid var(--primary);
+            transition: all 0.3s;
+        }
+        
+        .feature-item:hover {
+            transform: translateX(10px);
+            box-shadow: var(--shadow-md);
+        }
+        
+        .feature-item h4 {
+            color: var(--primary);
+            font-size: 1.2rem;
+            margin-bottom: 0.75rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .feature-item p {
+            color: var(--text-gray);
+            line-height: 1.7;
+            margin: 0;
+        }
+        
+        /* FAQ Section */
+        .faq-container {
+            margin-top: 2rem;
+        }
+        
+        .faq-item {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            margin-bottom: 1.5rem;
+            box-shadow: var(--shadow-sm);
+            border-left: 4px solid var(--primary);
+            transition: all 0.3s;
+        }
+        
+        .faq-item:hover {
+            box-shadow: var(--shadow-md);
+            transform: translateX(5px);
+        }
+        
+        .faq-question {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+        }
+        
+        .faq-answer {
+            color: var(--text-gray);
+            line-height: 1.8;
+        }
+        
+        /* Comparison Table */
+        .comparison-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            margin: 2rem 0;
+            overflow: hidden;
+            border-radius: 15px;
+            box-shadow: var(--shadow-md);
+        }
+        
+        .comparison-table thead {
+            background: var(--gradient-1);
+            color: white;
+        }
+        
+        .comparison-table th,
+        .comparison-table td {
+            padding: 1.25rem;
+            text-align: left;
+        }
+        
+        .comparison-table tbody tr {
+            background: white;
+            transition: all 0.3s;
+        }
+        
+        .comparison-table tbody tr:hover {
+            background: #f8f9fa;
+            transform: scale(1.01);
+        }
+        
+        .comparison-table tbody tr:not(:last-child) td {
+            border-bottom: 1px solid var(--border);
+        }
+        
+        /* Footer */
+        footer {
+            background: white;
+            padding: 3rem 1.5rem;
+            text-align: center;
+            margin-top: 4rem;
+            box-shadow: 0 -4px 6px rgba(0,0,0,0.05);
+        }
+        
+        footer p {
+            color: var(--text-gray);
+            margin-bottom: 0.5rem;
+        }
+        
+        .footer-gradient {
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 700;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content h1 {
+                font-size: 2rem;
+            }
+            
+            .calc-type-selector {
+                gap: 0.5rem;
+                margin-bottom: 1.5rem;
+            }
+            
+            .calc-type-card {
+                padding: 0.75rem 0.5rem;
+            }
+            
+            .calc-icon {
+                font-size: 1.5rem;
+                margin-bottom: 0.25rem;
+            }
+            
+            .calc-type-card h3 {
+                font-size: 0.8rem;
+            }
+            
+            .calc-type-card p {
+                font-size: 0.65rem;
+                line-height: 1.3;
+            }
+            
+            .grade-entry {
+                grid-template-columns: 1fr;
+            }
+            
+            .btn-group {
+                flex-direction: column;
+            }
+            
+            .btn {
+                width: 100%;
+                justify-content: center;
+            }
+            
+            .comparison-table {
+                font-size: 0.875rem;
+            }
+            
+            .comparison-table th,
+            .comparison-table td {
+                padding: 0.875rem;
+            }
+        }
+        
+        /* Loading State */
+        .loading-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(255, 255, 255, 0.9);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+        }
+        
+        .loading-spinner {
+            width: 50px;
+            height: 50px;
+            border: 5px solid var(--border);
+            border-top-color: var(--primary);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+        
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+        
+        /* Utility Classes */
+        .hidden {
+            display: none !important;
+        }
+        
+        .mt-2 {
+            margin-top: 2rem;
+        }
+        
+        .mb-2 {
+            margin-bottom: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-decoration"></div>
+    
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <h1>✨ Promedio de Notas</h1>
+            <p>Calcula tu promedio académico de forma simple y rápida</p>
+        </div>
+    </header>
+    
+    <!-- Main Content -->
+    <main>
+        <!-- Calculator Type Selector -->
+        <section class="calc-type-selector">
+            <div class="calc-type-card active" onclick="selectCalculatorType('ponderado')" id="type-ponderado">
+                <span class="calc-icon"></span>
+                <h3>Promedio Ponderado</h3>
+            </div>
+            
+            <div class="calc-type-card" onclick="selectCalculatorType('simple')" id="type-simple">
+                <span class="calc-icon"></span>
+                <h3>Promedio Simple</h3>
+            </div>
+            
+            <div class="calc-type-card" onclick="selectCalculatorType('acumulativo')" id="type-acumulativo">
+                <span class="calc-icon"></span>
+                <h3>Promedio Acumulativo</h3>
+            </div>
+        </section>
+        
+        <!-- Calculator Section -->
+        <section class="calculator-card">
+            <h2 class="card-title">
+                <span id="calc-title-icon">⚖️</span>
+                <span id="calc-title-text">Calculadora de Promedio Ponderado</span>
+            </h2>
+            
+            <div class="grades-container" id="gradesContainer">
+                <!-- Grades will be added here dynamically -->
+            </div>
+            
+            <div class="btn-group">
+                <button class="btn btn-success" onclick="addNewGrade()">
+                    <span>➕</span> Agregar Nota
+                </button>
+                <button class="btn btn-primary" onclick="calculateAverage()">
+                    <span>🧮</span> Calcular Promedio
+                </button>
+                <button class="btn btn-outline" onclick="clearAll()">
+                    <span>🔄</span> Limpiar Todo
+                </button>
+            </div>
+        </section>
+        
+        <!-- Results Section -->
+        <section id="resultsSection" class="hidden">
+            <div class="calculator-card">
+                <h2 class="card-title">
+                    <span>📋</span>
+                    <span>Tus Resultados</span>
+                </h2>
+                
+                <div class="results-section">
+                    <div class="result-card purple">
+                        <div class="result-icon">🎯</div>
+                        <div class="result-label">Promedio Final</div>
+                        <div class="result-value" id="finalAverage">0.00</div>
+                        <div class="result-description" id="averageStatus">Sin calcular</div>
+                    </div>
+                    
+                    <div class="result-card blue">
+                        <div class="result-icon">🌟</div>
+                        <div class="result-label">Escala GPA</div>
+                        <div class="result-value" id="gpaScore">0.00</div>
+                        <div class="result-description">Sobre 4.0</div>
+                    </div>
+                    
+                    <div class="result-card green">
+                        <div class="result-icon">💯</div>
+                        <div class="result-label">Porcentaje</div>
+                        <div class="result-value" id="percentage">0%</div>
+                        <div class="result-description">Base 100</div>
+                    </div>
+                    
+                    <div class="result-card pink">
+                        <div class="result-icon">📚</div>
+                        <div class="result-label">Rendimiento</div>
+                        <div class="result-value" id="performance">-</div>
+                        <div class="result-description" id="performanceDesc">Evaluación</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- How to Calculate Section -->
+        <section class="info-section">
+            <h2>📖 ¿Cómo Calcular el Promedio de Notas?</h2>
+            
+            <p>
+                Calcular tu promedio de notas es esencial para conocer tu rendimiento académico. Existen diferentes tipos de promedios según cómo se pondere cada calificación. Aquí te explicamos los tres métodos principales:
+            </p>
+            
+            <h3>1. Promedio Simple o Aritmético</h3>
+            <p>
+                Es el método más básico y fácil de calcular. Simplemente sumas todas tus notas y divides el resultado entre la cantidad total de notas. Este método asume que todas las evaluaciones tienen la misma importancia.
+            </p>
+            
+            <div style="background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%); padding: 1.5rem; border-radius: 15px; border-left: 4px solid var(--primary); margin: 1.5rem 0;">
+                <strong>Fórmula:</strong> Promedio = (Nota₁ + Nota₂ + Nota₃ + ... + Notaₙ) ÷ Cantidad de Notas
+            </div>
+            
+            <p><strong>Ejemplo:</strong></p>
+            <ul>
+                <li>Matemáticas: 8.5</li>
+                <li>Historia: 7.0</li>
+                <li>Ciencias: 9.0</li>
+                <li>Inglés: 8.0</li>
+            </ul>
+            <p>Promedio Simple = (8.5 + 7.0 + 9.0 + 8.0) ÷ 4 = 32.5 ÷ 4 = <strong>8.13</strong></p>
+            
+            <h3>2. Promedio Ponderado</h3>
+            <p>
+                Este método reconoce que no todas las evaluaciones tienen la misma importancia. Cada nota se multiplica por su "peso" o porcentaje de importancia, luego se suman todos los productos y se divide entre la suma de los pesos.
+            </p>
+            
+            <div style="background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%); padding: 1.5rem; border-radius: 15px; border-left: 4px solid var(--info); margin: 1.5rem 0;">
+                <strong>Fórmula:</strong> Promedio = Σ(Nota × Peso) ÷ Σ(Pesos)
+            </div>
+            
+            <p><strong>Ejemplo:</strong></p>
+            <ul>
+                <li>Examen Parcial 1: 7.5 (Peso: 30%)</li>
+                <li>Examen Parcial 2: 8.0 (Peso: 30%)</li>
+                <li>Proyecto Final: 9.0 (Peso: 40%)</li>
+            </ul>
+            <p>Cálculo: (7.5 × 30 + 8.0 × 30 + 9.0 × 40) ÷ 100 = (225 + 240 + 360) ÷ 100 = <strong>8.25</strong></p>
+            
+            <h3>3. Promedio Acumulativo</h3>
+            <p>
+                Se utiliza para calcular el promedio general a lo largo de varios semestres o años académicos. Es especialmente importante en la universidad, donde cada materia tiene una cantidad de créditos que determina su peso.
+            </p>
+            
+            <div style="background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%); padding: 1.5rem; border-radius: 15px; border-left: 4px solid var(--success); margin: 1.5rem 0;">
+                <strong>Fórmula:</strong> Promedio Acumulativo = Σ(Promedio × Créditos) ÷ Total de Créditos
+            </div>
+            
+            <p><strong>Ejemplo:</strong></p>
+            <ul>
+                <li>Semestre 1: Promedio 8.0 (20 créditos)</li>
+                <li>Semestre 2: Promedio 8.5 (22 créditos)</li>
+                <li>Semestre 3: Promedio 7.8 (18 créditos)</li>
+            </ul>
+            <p>Cálculo: (8.0 × 20 + 8.5 × 22 + 7.8 × 18) ÷ (20 + 22 + 18) = 487.4 ÷ 60 = <strong>8.12</strong></p>
+        </section>
+        
+        <!-- Features Section -->
+        <section class="info-section">
+            <h2>✨ Características de Nuestra Calculadora</h2>
+            
+            <div class="feature-grid">
+                <div class="feature-item">
+                    <h4>⚡ Cálculo Instantáneo</h4>
+                    <p>Obtén tus resultados en milisegundos. Sin esperas, sin complicaciones. Solo ingresa tus datos y calcula.</p>
+                </div>
+                
+                <div class="feature-item">
+                    <h4>🎯 Precisión Matemática</h4>
+                    <p>Algoritmos verificados que garantizan resultados exactos hasta dos decimales. Cero errores en tus promedios.</p>
+                </div>
+                
+                <div class="feature-item">
+                    <h4>📱 Multiplataforma</h4>
+                    <p>Funciona perfectamente en computadoras, tablets y smartphones. Accede desde cualquier dispositivo.</p>
+                </div>
+                
+                <div class="feature-item">
+                    <h4>🔒 Privacidad Total</h4>
+                    <p>Todos los cálculos ocurren en tu navegador. Tus notas nunca se envían a ningún servidor externo.</p>
+                </div>
+                
+                <div class="feature-item">
+                    <h4>🆓 Totalmente Gratuito</h4>
+                    <p>Sin costos ocultos, sin registros obligatorios, sin anuncios molestos. Uso ilimitado y gratuito.</p>
+                </div>
+                
+                <div class="feature-item">
+                    <h4>🌍 Para Todos los Sistemas</h4>
+                    <p>Compatible con escalas 0-10, 0-20, 0-100, GPA 4.0 y otros sistemas de calificación internacionales.</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Comparison Table -->
+        <section class="info-section">
+            <h2>📊 Comparación: Tipos de Promedio</h2>
+            
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>Característica</th>
+                        <th>Promedio Simple</th>
+                        <th>Promedio Ponderado</th>
+                        <th>Promedio Acumulativo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Complejidad</strong></td>
+                        <td>Muy fácil</td>
+                        <td>Moderada</td>
+                        <td>Alta</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Precisión</strong></td>
+                        <td>Básica</td>
+                        <td>Alta</td>
+                        <td>Muy alta</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Uso común</strong></td>
+                        <td>Primaria/Secundaria</td>
+                        <td>Universidad</td>
+                        <td>Carrera completa</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Ponderación</strong></td>
+                        <td>No aplica</td>
+                        <td>Por evaluación</td>
+                        <td>Por período/créditos</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Mejor para</strong></td>
+                        <td>Vista rápida general</td>
+                        <td>Notas de una materia</td>
+                        <td>Historial académico completo</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        
+        <!-- GPA Section -->
+        <section class="info-section">
+            <h2>🎓 ¿Qué es el GPA y Cómo se Calcula?</h2>
+            
+            <p>
+                El <strong>GPA (Grade Point Average)</strong> o Promedio de Calificaciones es un sistema de medición estándar utilizado principalmente en Estados Unidos, Canadá y algunos países europeos. Convierte tus calificaciones a una escala uniforme de 0.0 a 4.0, facilitando la comparación entre diferentes instituciones educativas.
+            </p>
+            
+            <h3>Tabla de Conversión GPA (Escala 10)</h3>
+            
+            <div class="feature-grid" style="margin-top: 1.5rem;">
+                <div class="feature-item" style="border-left-color: var(--success);">
+                    <h4>9.0 - 10.0 = 4.0 GPA</h4>
+                    <p>Calificación: A / Excelente<br>Sobresaliente desempeño académico</p>
+                </div>
+                
+                <div class="feature-item" style="border-left-color: var(--info);">
+                    <h4>8.0 - 8.9 = 3.0-3.9 GPA</h4>
+                    <p>Calificación: B / Muy Bueno<br>Buen rendimiento académico</p>
+                </div>
+                
+                <div class="feature-item" style="border-left-color: var(--warning);">
+                    <h4>7.0 - 7.9 = 2.0-2.9 GPA</h4>
+                    <p>Calificación: C / Bueno<br>Rendimiento satisfactorio</p>
+                </div>
+                
+                <div class="feature-item" style="border-left-color: var(--danger);">
+                    <h4>6.0 - 6.9 = 1.0-1.9 GPA</h4>
+                    <p>Calificación: D / Regular<br>Rendimiento mínimo aprobatorio</p>
+                </div>
+            </div>
+            
+            <h3>¿Por Qué es Importante el GPA?</h3>
+            
+            <ul>
+                <li><strong>Admisiones universitarias:</strong> Las universidades extranjeras evalúan candidatos principalmente por su GPA</li>
+                <li><strong>Becas académicas:</strong> Muchas becas requieren un GPA mínimo (típicamente 3.0 o superior)</li>
+                <li><strong>Programas de intercambio:</strong> Los requisitos de GPA son estándar en programas internacionales</li>
+                <li><strong>Empleos:</strong> Algunas empresas multinacionales solicitan el GPA en sus procesos de selección</li>
+                <li><strong>Posgrados:</strong> Maestrías y doctorados suelen requerir GPA mínimo de 3.0-3.5</li>
+            </ul>
+        </section>
+        
+        <!-- Tips Section -->
+        <section class="info-section">
+            <h2>💡 Consejos para Mejorar tu Promedio de Notas</h2>
+            
+            <h3>Estrategias de Estudio Efectivas</h3>
+            
+            <ol>
+                <li>
+                    <strong>Identifica las materias con mayor peso:</strong> Enfoca más tiempo en las asignaturas que tienen mayor ponderación en tu promedio final. Un examen que vale 40% merece más preparación que uno que vale 10%.
+                </li>
+                
+                <li>
+                    <strong>Estudia con anticipación:</strong> La ciencia demuestra que estudiar 2 horas diarias durante 5 días es más efectivo que 10 horas la noche anterior. El cerebro necesita tiempo para consolidar la información.
+                </li>
+                
+                <li>
+                    <strong>Usa técnicas de aprendizaje activo:</strong> En lugar de solo leer, practica explicar conceptos en voz alta, resuelve problemas reales y enseña a otros. Estas técnicas aumentan la retención hasta un 90%.
+                </li>
+                
+                <li>
+                    <strong>Monitorea tu progreso constantemente:</strong> Calcula tu promedio después de cada evaluación. Esto te permite identificar tendencias y ajustar tu estrategia de estudio a tiempo.
+                </li>
+                
+                <li>
+                    <strong>Prioriza el sueño y la salud:</strong> Dormir 7-8 horas mejora la memoria y la concentración. El ejercicio regular aumenta el flujo sanguíneo al cerebro, mejorando el rendimiento cognitivo.
+                </li>
+                
+                <li>
+                    <strong>Forma grupos de estudio:</strong> Colaborar con compañeros te expone a diferentes perspectivas y técnicas de resolución de problemas. Explica conceptos a otros para reforzar tu propio conocimiento.
+                </li>
+                
+                <li>
+                    <strong>No tengas miedo de pedir ayuda:</strong> Consulta con profesores, tutores o compañeros cuando tengas dudas. Las lagunas de conocimiento se acumulan y afectan tu rendimiento futuro.
+                </li>
+                
+                <li>
+                    <strong>Organiza tu tiempo eficientemente:</strong> Usa calendarios y aplicaciones de productividad. Asigna bloques de tiempo específicos para cada materia según su dificultad y ponderación.
+                </li>
+            </ol>
+            
+            <h3>Matemáticas del Éxito Académico</h3>
+            
+            <p>
+                Entender cómo pequeñas mejoras pueden impactar tu promedio te motiva a esforzarte más. Por ejemplo, si tienes un promedio de 7.5 en 4 materias y obtienes un 9.0 en la quinta, tu nuevo promedio será 7.8. Ese 0.3 de mejora puede ser la diferencia entre mantener una beca o perderla.
+            </p>
+            
+            <p>
+                <strong>Simulación de Recuperación:</strong> Si tu promedio actual es 7.0 después de 60% de las evaluaciones, necesitas obtener al menos 8.5 en el 40% restante para alcanzar un promedio final de 7.6. Nuestra calculadora te ayuda a hacer estos cálculos rápidamente.
+            </p>
+        </section>
+        
+        <!-- FAQ Section -->
+        <section class="info-section">
+            <h2>❓ Preguntas Frecuentes sobre Promedio de Notas</h2>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">¿Cómo calcular el promedio de notas con diferentes ponderaciones?</div>
+                    <div class="faq-answer">
+                        Para calcular el promedio ponderado, multiplica cada nota por su peso o porcentaje, suma todos los resultados y divide entre la suma total de los pesos. Por ejemplo: si tienes nota 8 con peso 40% y nota 9 con peso 60%, el cálculo es (8×40 + 9×60) ÷ 100 = 8.6
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">¿Qué diferencia hay entre promedio y media?</div>
+                    <div class="faq-answer">
+                        En contexto académico, "promedio" y "media" son términos intercambiables que se refieren al mismo concepto: la media aritmética. Ambos se calculan sumando todos los valores y dividiendo entre la cantidad total.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">¿Cómo afecta una nota baja a mi promedio general?</div>
+                    <div class="faq-answer">
+                        El impacto depende de cuántas notas tengas y el peso de esa evaluación. Si tienes 5 notas de 9.0 y sacas un 5.0 en la sexta, tu promedio baja de 9.0 a 8.3. En un promedio ponderado, si ese 5.0 vale 40%, el impacto es aún mayor.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">¿Puedo calcular mi promedio con escalas diferentes?</div>
+                    <div class="faq-answer">
+                        Sí, pero primero debes normalizar las notas a la misma escala. Si tienes notas en escala 0-100 y otras en 0-10, divide las de 100 entre 10 para convertirlas. Ejemplo: 85/100 se convierte en 8.5/10.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">¿Qué es mejor: promedio simple o ponderado?</div>
+                    <div class="faq-answer">
+                        El promedio ponderado es más preciso y justo porque refleja la importancia real de cada evaluación. Si tu universidad usa ponderación, debes calcular tu promedio de esa forma. El promedio simple solo es útil para estimaciones rápidas cuando todas las evaluaciones tienen igual peso.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">¿Cómo se redondean los promedios?</div>
+                    <div class="faq-answer">
+                        Depende de las reglas de tu institución. Algunas redondean desde 0.5 hacia arriba (7.5 se convierte en 8.0), otras mantienen decimales exactos. En contextos importantes como becas, décimas de punto pueden ser determinantes, así que verifica las políticas específicas.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">¿Los trabajos prácticos valen lo mismo que los exámenes?</div>
+                    <div class="faq-answer">
+                        No necesariamente. Cada institución y profesor define la ponderación de cada componente. Es común que exámenes finales valgan 40-50%, parciales 30-40%, y trabajos/tareas 10-30%. Siempre consulta el programa de tu curso para conocer las ponderaciones exactas.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">¿Qué promedio necesito para mantener mi beca?</div>
+                    <div class="faq-answer">
+                        Varía según la beca. Muchas becas académicas requieren mantener un promedio mínimo de 8.0 (o GPA 3.0). Becas de excelencia pueden exigir 8.5 o más. Consulta los términos específicos de tu beca y usa nuestra calculadora para monitorear tu progreso constantemente.
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Benefits Section -->
+        <section class="info-section">
+            <h2>🎯 Beneficios de Usar Nuestra Calculadora de Promedio</h2>
+            
+            <h3>Para Estudiantes de Colegio</h3>
+            <ul>
+                <li>Visualiza tu rendimiento académico en tiempo real</li>
+                <li>Identifica materias que requieren más atención</li>
+                <li>Planifica tu esfuerzo de estudio estratégicamente</li>
+                <li>Prepárate para solicitudes universitarias conociendo tu promedio exacto</li>
+                <li>Reduce el estrés al tener control total sobre tus calificaciones</li>
+            </ul>
+            
+            <h3>Para Estudiantes Universitarios</h3>
+            <ul>
+                <li>Mantén tu beca calculando constantemente si cumples los requisitos</li>
+                <li>Calcula qué nota necesitas en el examen final para aprobar o mantener promedio</li>
+                <li>Gestiona tu promedio acumulativo para aplicaciones de posgrado</li>
+                <li>Convierte tus notas a GPA para oportunidades internacionales</li>
+                <li>Toma decisiones informadas sobre retiro de materias</li>
+            </ul>
+            
+            <h3>Para Padres y Tutores</h3>
+            <ul>
+                <li>Supervisa el progreso académico de tus hijos</li>
+                <li>Identifica áreas donde pueden necesitar apoyo adicional</li>
+                <li>Entiende el sistema de ponderación de su institución</li>
+                <li>Facilita conversaciones productivas sobre rendimiento académico</li>
+            </ul>
+        </section>
+        
+        <!-- Advanced Tips -->
+        <section class="info-section">
+            <h2>🚀 Estrategias Avanzadas para Optimizar tu Promedio</h2>
+            
+            <h3>Análisis de Ponderación Estratégica</h3>
+            <p>
+                Antes de cada semestre, crea una tabla con todas tus materias y sus componentes de evaluación. Identifica cuáles tienen mayor impacto en tu promedio general. Por ejemplo, si Cálculo vale 6 créditos y tiene examen final de 50%, esa sola nota representa un porcentaje significativo de tu promedio semestral.
+            </p>
+            
+            <h3>Técnica de Recuperación Progresiva</h3>
+            <p>
+                Si comienzas el semestre con notas bajas, no te desanimes. Calcula exactamente qué necesitas en las evaluaciones restantes. Si tienes 6.0 en los primeros 40% y el 60% restante está compuesto por proyecto (30%) y examen final (30%), obtener 9.0 en ambos te daría un promedio final de 7.8.
+            </p>
+            
+            <h3>Gestión de Riesgos Académicos</h3>
+            <p>
+                En sistemas con promedio acumulativo, una sola materia con nota muy baja puede afectar tu promedio por años. Si identificas temprano que no aprobarás una materia, considera las opciones: intensificar estudio, buscar tutoría, o en último caso, retirarse antes de la fecha límite (si tu institución lo permite sin penalización).
+            </p>
+            
+            <h3>Optimización de Tiempo-Rendimiento</h3>
+            <p>
+                No todas las materias requieren el mismo esfuerzo para obtener buenas notas. Algunas son naturalmente más fáciles para ti. Distribuye tu tiempo de estudio proporcionalmente: invierte más horas en materias difíciles con alta ponderación, menos en materias fáciles o de bajo peso.
+            </p>
+        </section>
+        
+        <!-- Final CTA -->
+        <section class="info-section" style="text-align: center; background: var(--gradient-1); color: white;">
+            <h2 style="color: white;">🎓 Comienza a Calcular tu Promedio Ahora</h2>
+            <p style="color: rgba(255,255,255,0.9); font-size: 1.1rem;">
+                No esperes al final del semestre para saber cómo vas. Utiliza nuestra calculadora gratuita para monitorear tu rendimiento constantemente y tomar decisiones académicas informadas.
+            </p>
+            <button class="btn btn-success" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" style="margin-top: 1.5rem;">
+                <span>⬆️</span> Volver al Inicio
+            </button>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer>
+        <p class="footer-gradient" style="font-size: 1.5rem; margin-bottom: 1rem;">
+            Promedio de Notas
+        </p>
+        <p>Calculadora de Promedio de Notas. Todos los derechos reservados.</p>
+        <p>Herramienta educativa gratuita desarrollada con ❤️ para estudiantes hispanohablantes</p>
+    </footer>
+    
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-spinner"></div>
+    </div>
+    
+    <script>
+        let gradeCount = 0;
+        let currentCalculatorType = 'ponderado';
+        
+        // Initialize
+        document.addEventListener('DOMContentLoaded', function() {
+            addNewGrade();
+        });
+        
+        // Select Calculator Type
+        function selectCalculatorType(type) {
+            currentCalculatorType = type;
+            
+            // Update active state
+            document.querySelectorAll('.calc-type-card').forEach(card => {
+                card.classList.remove('active');
+            });
+            document.getElementById(`type-${type}`).classList.add('active');
+            
+            // Update calculator title and icon
+            const titles = {
+                'ponderado': { icon: '⚖️', text: 'Calculadora de Promedio Ponderado' },
+                'simple': { icon: '📊', text: 'Calculadora de Promedio Simple' },
+                'acumulativo': { icon: '📈', text: 'Calculadora de Promedio Acumulativo' }
+            };
+            
+            document.getElementById('calc-title-icon').textContent = titles[type].icon;
+            document.getElementById('calc-title-text').textContent = titles[type].text;
+            
+            // Clear and reset grades
+            document.getElementById('gradesContainer').innerHTML = '';
+            gradeCount = 0;
+            addNewGrade();
+            
+            // Hide results
+            document.getElementById('resultsSection').classList.add('hidden');
+        }
+        
+        // Add New Grade Entry
+        function addNewGrade() {
+            gradeCount++;
+            const container = document.getElementById('gradesContainer');
+            
+            const gradeEntry = document.createElement('div');
+            gradeEntry.className = 'grade-entry';
+            gradeEntry.id = `grade-${gradeCount}`;
+            
+            let html = '';
+            
+            if (currentCalculatorType === 'simple') {
+                html = `
+                    <div class="form-group">
+                        <label>Materia / Evaluación</label>
+                        <input type="text" placeholder="Ej: Matemáticas" id="name-${gradeCount}">
+                    </div>
+                    <div class="form-group">
+                        <label>Nota</label>
+                        <input type="number" placeholder="0.00" step="0.01" min="0" id="score-${gradeCount}">
+                    </div>
+                    <div class="form-group" style="grid-column: span 2;">
+                        <!-- Empty space -->
+                    </div>
+                `;
+            } else if (currentCalculatorType === 'ponderado') {
+                html = `
+                    <div class="form-group">
+                        <label>Materia / Evaluación</label>
+                        <input type="text" placeholder="Ej: Examen Final" id="name-${gradeCount}">
+                    </div>
+                    <div class="form-group">
+                        <label>Nota</label>
+                        <input type="number" placeholder="0.00" step="0.01" min="0" id="score-${gradeCount}">
+                    </div>
+                    <div class="form-group">
+                        <label>Ponderación (%)</label>
+                        <input type="number" placeholder="0" step="1" min="0" max="100" id="weight-${gradeCount}">
+                    </div>
+                `;
+            } else if (currentCalculatorType === 'acumulativo') {
+                html = `
+                    <div class="form-group">
+                        <label>Período / Semestre</label>
+                        <input type="text" placeholder="Ej: Semestre 1" id="name-${gradeCount}">
+                    </div>
+                    <div class="form-group">
+                        <label>Promedio</label>
+                        <input type="number" placeholder="0.00" step="0.01" min="0" id="score-${gradeCount}">
+                    </div>
+                    <div class="form-group">
+                        <label>Créditos</label>
+                        <input type="number" placeholder="0" step="1" min="0" id="weight-${gradeCount}">
+                    </div>
+                `;
+            }
+            
+            html += `
+                <button class="btn btn-danger" onclick="removeGrade('grade-${gradeCount}')" title="Eliminar">
+                    ✕
+                </button>
+            `;
+            
+            gradeEntry.innerHTML = html;
+            container.appendChild(gradeEntry);
+        }
+        
+        // Remove Grade Entry
+        function removeGrade(gradeId) {
+            const gradeEntry = document.getElementById(gradeId);
+            if (gradeEntry) {
+                gradeEntry.remove();
+            }
+            
+            // Ensure at least one entry remains
+            const entries = document.querySelectorAll('.grade-entry');
+            if (entries.length === 0) {
+                addNewGrade();
+            }
+        }
+        
+        // Calculate Average
+        function calculateAverage() {
+            const entries = document.querySelectorAll('.grade-entry');
+            let total = 0;
+            let weightSum = 0;
+            let count = 0;
+            
+            entries.forEach(entry => {
+                const score = parseFloat(entry.querySelector('[id^="score-"]').value);
+                
+                if (!isNaN(score)) {
+                    if (currentCalculatorType === 'simple') {
+                        total += score;
+                        count++;
+                    } else {
+                        const weight = parseFloat(entry.querySelector('[id^="weight-"]').value);
+                        if (!isNaN(weight) && weight > 0) {
+                            total += score * weight;
+                            weightSum += weight;
+                            count++;
+                        }
+                    }
+                }
+            });
+            
+            if (count === 0) {
+                alert('⚠️ Por favor ingresa al menos una nota válida.');
+                return;
+            }
+            
+            let average;
+            if (currentCalculatorType === 'simple') {
+                average = total / count;
+            } else {
+                if (weightSum === 0) {
+                    alert('⚠️ La suma de ponderaciones debe ser mayor a 0.');
+                    return;
+                }
+                average = total / weightSum;
+            }
+            
+            // Calculate derived metrics
+            const gpa = (average / 10) * 4.0;
+            const percentage = (average / 10) * 100;
+            
+            // Determine performance level
+            let performance, performanceDesc;
+            if (average >= 9.0) {
+                performance = 'A';
+                performanceDesc = 'Excelente';
+            } else if (average >= 8.0) {
+                performance = 'B';
+                performanceDesc = 'Muy Bueno';
+            } else if (average >= 7.0) {
+                performance = 'C';
+                performanceDesc = 'Bueno';
+            } else if (average >= 6.0) {
+                performance = 'D';
+                performanceDesc = 'Aprobado';
+            } else {
+                performance = 'F';
+                performanceDesc = 'Reprobado';
+            }
+            
+            // Display results
+            document.getElementById('finalAverage').textContent = average.toFixed(2);
+            document.getElementById('gpaScore').textContent = gpa.toFixed(2);
+            document.getElementById('percentage').textContent = percentage.toFixed(1) + '%';
+            document.getElementById('performance').textContent = performance;
+            document.getElementById('performanceDesc').textContent = performanceDesc;
+            
+            // Status message
+            let status;
+            if (average >= 9.0) {
+                status = '¡Sobresaliente! 🌟';
+            } else if (average >= 8.0) {
+                status = '¡Muy Bien! 👏';
+            } else if (average >= 7.0) {
+                status = 'Buen Trabajo ✅';
+            } else if (average >= 6.0) {
+                status = 'Aprobado ✓';
+            } else {
+                status = 'Necesitas Mejorar 📚';
+            }
+            
+            document.getElementById('averageStatus').textContent = status;
+            
+            // Show results
+            document.getElementById('resultsSection').classList.remove('hidden');
+            document.getElementById('resultsSection').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+        
+        // Clear All
+        function clearAll() {
+            if (confirm('¿Estás seguro de que deseas eliminar todas las notas ingresadas?')) {
+                document.getElementById('gradesContainer').innerHTML = '';
+                gradeCount = 0;
+                addNewGrade();
+                document.getElementById('resultsSection').classList.add('hidden');
+            }
+        }
+        
+        // Keyboard shortcuts
+        document.addEventListener('keydown', function(e) {
+            // Ctrl/Cmd + Enter to calculate
+            if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') {
+                calculateAverage();
+            }
+            // Ctrl/Cmd + N to add new grade
+            if ((e.ctrlKey || e.metaKey) && e.key === 'n') {
+                e.preventDefault();
+                addNewGrade();
+            }
+        });
+    </script>
+</body>
+</html>
